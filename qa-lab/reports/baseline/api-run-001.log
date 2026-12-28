@@ -1,0 +1,369 @@
+yarn run v1.22.22
+$ yarn cypress:run --spec 'cypress/tests/api/*' --browser chrome --headless
+$ wait-on --timeout 60s http://localhost:3000 http://localhost:3001
+$ cypress run --spec 'cypress/tests/api/*' --browser chrome --headless
+The experimentalStudio option was removed in Cypress version 15.4.0.
+
+Cypress Studio is now available for all users.
+
+You can safely remove this option from your config.
+
+
+============================================================================
+
+  (Run Starting)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Cypress:        16.7.0                                                                         │
+  │ Browser:        Chrome 159 (headless)                                                          │
+  │ Node Version:   v22.20.0 (/Users/danielecarnauba/.nvm/versions/node/v22.20.0/bin/node)         │
+  │ Specs:          9 found (api-bankaccounts.spec.ts, api-banktransfers.spec.ts, api-comments.spe │
+  │                 c.ts, api-contacts.spec.ts, api-likes.spec.ts, api-notifications.spec.ts, api- │
+  │                 testdata.spec.ts, api-transactions.spec.ts, api-users.spec.ts)                 │
+  │ Searched:       cypress/tests/api/*                                                            │
+  │ Experiments:    experimentalRunAllSpecs=true                                                   │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  api-bankaccounts.spec.ts                                                        (1 of 9)
+
+
+  Bank Accounts API
+    GET /bankAccounts
+      ✓ gets a list of bank accounts for user (391ms)
+    GET /bankAccounts/:bankAccountId
+      ✓ gets a bank account (370ms)
+    POST /bankAccounts
+      ✓ creates a new bank account (204ms)
+    DELETE /contacts/:bankAccountId
+      ✓ deletes a bank account (275ms)
+    /graphql
+      ✓ gets a list of bank accounts for user (179ms)
+      ✓ creates a new bank account (148ms)
+      ✓ deletes a bank account (144ms)
+
+
+  7 passing (2s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        7                                                                                │
+  │ Passing:      7                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  0                                                                                │
+  │ Video:        false                                                                            │
+  │ Duration:     1 second                                                                         │
+  │ Spec Ran:     api-bankaccounts.spec.ts                                                         │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  api-banktransfers.spec.ts                                                       (2 of 9)
+
+
+  Bank Transfer API
+    GET /bankTransfer
+      ✓ gets a list of bank transfers for user (267ms)
+
+
+  1 passing (282ms)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        1                                                                                │
+  │ Passing:      1                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  0                                                                                │
+  │ Video:        false                                                                            │
+  │ Duration:     0 seconds                                                                        │
+  │ Spec Ran:     api-banktransfers.spec.ts                                                        │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  api-comments.spec.ts                                                            (3 of 9)
+
+
+  Comments API
+    GET /comments/:transactionId
+      ✓ gets a list of comments for a transaction (379ms)
+    POST /comments/:transactionId
+      ✓ creates a new comment for a transaction (139ms)
+
+
+  2 passing (551ms)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        2                                                                                │
+  │ Passing:      2                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  0                                                                                │
+  │ Video:        false                                                                            │
+  │ Duration:     0 seconds                                                                        │
+  │ Spec Ran:     api-comments.spec.ts                                                             │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  api-contacts.spec.ts                                                            (4 of 9)
+
+
+  Contacts API
+    GET /contacts/:username
+      ✓ gets a list of contacts by username (211ms)
+    POST /contacts
+      ✓ creates a new contact (226ms)
+      ✓ errors when invalid contactUserId (130ms)
+    DELETE /contacts/:contactId
+      ✓ deletes a contact (137ms)
+
+
+  4 passing (743ms)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        4                                                                                │
+  │ Passing:      4                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  0                                                                                │
+  │ Video:        false                                                                            │
+  │ Duration:     0 seconds                                                                        │
+  │ Spec Ran:     api-contacts.spec.ts                                                             │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  api-likes.spec.ts                                                               (5 of 9)
+
+
+  Likes API
+    GET /likes/:transactionId
+      ✓ gets a list of likes for a transaction (172ms)
+    POST /likes/:transactionId
+      ✓ creates a new like for a transaction (150ms)
+
+
+  2 passing (339ms)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        2                                                                                │
+  │ Passing:      2                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  0                                                                                │
+  │ Video:        false                                                                            │
+  │ Duration:     0 seconds                                                                        │
+  │ Spec Ran:     api-likes.spec.ts                                                                │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  api-notifications.spec.ts                                                       (6 of 9)
+
+
+  Notifications API
+    GET /notifications
+      ✓ gets a list of notifications for a user (226ms)
+    POST /notifications
+      ✓ creates notifications for transaction, like and comment (152ms)
+    PATCH /notifications/:notificationId
+      ✓ updates a notification (153ms)
+      ✓ errors when invalid field sent (147ms)
+
+
+  4 passing (710ms)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        4                                                                                │
+  │ Passing:      4                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  0                                                                                │
+  │ Video:        false                                                                            │
+  │ Duration:     0 seconds                                                                        │
+  │ Spec Ran:     api-notifications.spec.ts                                                        │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  api-testdata.spec.ts                                                            (7 of 9)
+
+
+  Test Data API
+    GET /testData/:entity
+      ✓ gets remote mock data for users (165ms)
+      ✓ gets remote mock data for contacts (108ms)
+      ✓ gets remote mock data for bankaccounts (118ms)
+      ✓ gets remote mock data for notifications (136ms)
+      ✓ gets remote mock data for transactions (133ms)
+      ✓ gets remote mock data for likes (115ms)
+      ✓ gets remote mock data for comments (160ms)
+      ✓ gets remote mock data for banktransfers (107ms)
+
+
+  8 passing (1s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        8                                                                                │
+  │ Passing:      8                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  0                                                                                │
+  │ Video:        false                                                                            │
+  │ Duration:     1 second                                                                         │
+  │ Spec Ran:     api-testdata.spec.ts                                                             │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  api-transactions.spec.ts                                                        (8 of 9)
+
+
+  Transactions API
+    GET /transactions
+      ✓ gets a list of transactions for user (default) (302ms)
+      ✓ gets a list of pending request transactions for user (132ms)
+      ✓ gets a list of pending request transactions for user between a time range (128ms)
+    GET /transactions/contacts
+      ✓ gets a list of transactions for users list of contacts, page one (175ms)
+      ✓ gets a list of transactions for users list of contacts, page two (150ms)
+    GET /transactions/public
+      ✓ gets a list of public transactions (173ms)
+    POST /transactions
+      ✓ creates a new payment (143ms)
+      ✓ creates a new request (139ms)
+    PATCH /transactions/:transactionId
+      ✓ updates a transaction (207ms)
+      ✓ errors when an invalid field sent (133ms)
+
+
+  10 passing (2s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        10                                                                               │
+  │ Passing:      10                                                                               │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  0                                                                                │
+  │ Video:        false                                                                            │
+  │ Duration:     1 second                                                                         │
+  │ Spec Ran:     api-transactions.spec.ts                                                         │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  api-users.spec.ts                                                               (9 of 9)
+
+
+  Users API
+    GET /users
+      ✓ gets a list of users (174ms)
+    GET /users/:userId
+      ✓ gets a user (109ms)
+      ✓ errors when invalid userId (105ms)
+    GET /users/profile/:username
+      ✓ gets a user profile by username (107ms)
+    GET /users/search
+      ✓ gets users by email (109ms)
+      ✓ gets users by phone number (118ms)
+      ✓ gets users by username (101ms)
+    POST /users
+      ✓ creates a new user (196ms)
+      ✓ creates a new user with an account balance in cents (182ms)
+      ✓ errors when an invalid field sent (117ms)
+    PATCH /users/:userId
+      ✓ updates a user (108ms)
+      ✓ errors when an invalid field sent (105ms)
+    POST /login
+      ✓ logs in as a user (181ms)
+
+
+  13 passing (2s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        13                                                                               │
+  │ Passing:      13                                                                               │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  0                                                                                │
+  │ Video:        false                                                                            │
+  │ Duration:     1 second                                                                         │
+  │ Spec Ran:     api-users.spec.ts                                                                │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+============================================================================
+
+  (Run Finished)
+
+
+       Spec                                              Tests  Passing  Failing  Pending  Skipped  
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ ✔  api-bankaccounts.spec.ts                 00:01        7        7        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ ✔  api-banktransfers.spec.ts                282ms        1        1        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ ✔  api-comments.spec.ts                     550ms        2        2        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ ✔  api-contacts.spec.ts                     745ms        4        4        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ ✔  api-likes.spec.ts                        341ms        2        2        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ ✔  api-notifications.spec.ts                712ms        4        4        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ ✔  api-testdata.spec.ts                     00:01        8        8        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ ✔  api-transactions.spec.ts                 00:01       10       10        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ ✔  api-users.spec.ts                        00:01       13       13        -        -        - │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+    ✔  All specs passed!                        00:09       51       51        -        -        -  
+
+Done in 29.74s.

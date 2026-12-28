@@ -1,0 +1,81 @@
+
+{
+  "baseline_id": "BASELINE-001",
+  "execution_date": "2026-12-28",
+  "project": "ai-qa-cypress-lab",
+  "git": {
+    "branch": "lab/01-environment-setup",
+    "commit": "ac056987cc64c848d4c3791475bb4fb9863db4f6",
+    "runtime_database_modified": true
+  },
+  "environment": {
+    "os": "macOS",
+    "architecture": "ARM64",
+    "node_version": "22.20.0",
+    "yarn_version": "1.22.22",
+    "cypress_version": "16.7.0",
+    "browser": "chrome",
+    "execution_mode": "headless",
+    "viewport": {
+      "width": 1280,
+      "height": 1000
+    },
+    "configured_retries": 2,
+    "coverage_enabled": false,
+    "ai_enabled": false
+  },
+  "suites": [
+    {
+      "run_id": "BASELINE-UI-001",
+      "type": "UI",
+      "specs": 7,
+      "tests": 58,
+      "passed": 58,
+      "failed": 0,
+      "pending": 0,
+      "skipped": 0,
+      "pass_rate": 1.0,
+      "reported_duration_ms": 74000,
+      "command_duration_ms": 91890,
+      "retry_text_matches": 0,
+      "log_file": "ui-desktop-run-001.log"
+    },
+    {
+      "run_id": "BASELINE-API-001",
+      "type": "API",
+      "specs": 9,
+      "tests": 51,
+      "passed": 51,
+      "failed": 0,
+      "pending": 0,
+      "skipped": 0,
+      "pass_rate": 1.0,
+      "reported_duration_ms": 9000,
+      "command_duration_ms": null,
+      "retry_text_matches": 0,
+      "log_file": "api-run-001.log"
+    }
+  ],
+  "summary": {
+    "specs": 16,
+    "tests": 109,
+    "passed": 109,
+    "failed": 0,
+    "pending": 0,
+    "skipped": 0,
+    "pass_rate": 1.0,
+    "combined_reported_duration_ms": 83000,
+    "actual_retry_count": null,
+    "flaky_test_rate": null,
+    "code_coverage": null,
+    "requirement_coverage": null,
+    "mutation_score": null
+  },
+  "excluded_test_types": [
+    "mobile",
+    "component",
+    "unit",
+    "demo",
+    "external_authentication"
+  ]
+}

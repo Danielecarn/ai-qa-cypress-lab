@@ -1,0 +1,17 @@
+run_id,suite,spec,tests,passed,failed,pending,skipped,reported_duration_ms
+BASELINE-UI-001,UI,auth.spec.ts,8,8,0,0,0,11000
+BASELINE-UI-001,UI,bankaccounts.spec.ts,4,4,0,0,0,7000
+BASELINE-UI-001,UI,new-transaction.spec.ts,10,10,0,0,0,16000
+BASELINE-UI-001,UI,notifications.spec.ts,7,7,0,0,0,10000
+BASELINE-UI-001,UI,transaction-feeds.spec.ts,20,20,0,0,0,18000
+BASELINE-UI-001,UI,transaction-view.spec.ts,6,6,0,0,0,5000
+BASELINE-UI-001,UI,user-settings.spec.ts,3,3,0,0,0,4000
+BASELINE-API-001,API,api-bankaccounts.spec.ts,7,7,0,0,0,1000
+BASELINE-API-001,API,api-banktransfers.spec.ts,1,1,0,0,0,282
+BASELINE-API-001,API,api-comments.spec.ts,2,2,0,0,0,550
+BASELINE-API-001,API,api-contacts.spec.ts,4,4,0,0,0,745
+BASELINE-API-001,API,api-likes.spec.ts,2,2,0,0,0,341
+BASELINE-API-001,API,api-notifications.spec.ts,4,4,0,0,0,712
+BASELINE-API-001,API,api-testdata.spec.ts,8,8,0,0,0,1000
+BASELINE-API-001,API,api-transactions.spec.ts,10,10,0,0,0,1000
+BASELINE-API-001,API,api-users.spec.ts,13,13,0,0,0,1000
