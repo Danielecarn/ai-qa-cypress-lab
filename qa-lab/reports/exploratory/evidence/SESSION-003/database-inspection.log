@@ -1,0 +1,24 @@
+┌─────────┬───────────────┬──────────────┬──────────────────────────────────────┬────────────────┬───────────────────┬───────────────┬─────────────────┬───────────┐
+│ (index) │ id            │ userId       │ bankName                             │ bankNameLength │ trimmedNameLength │ routingNumber │ accountNumber   │ isDeleted │
+├─────────┼───────────────┼──────────────┼──────────────────────────────────────┼────────────────┼───────────────────┼───────────────┼─────────────────┼───────────┤
+│ 0       │ 'pgl34JtnfhX' │ 'uBmeaz5pX'  │ `"Waters, King and O'Reilly Bank"`   │ 30             │ 30                │ '"996645387"' │ '"7774132232"'  │ true      │
+│ 1       │ 'I8qfnpz9q4a' │ 'GjWovtg2hr' │ `"D'Amore Inc Bank"`                 │ 16             │ 16                │ '"501852312"' │ '"5785581121"'  │ false     │
+│ 2       │ 'u38OUb2kt0L' │ '_XblMqbuoP' │ '"Okuneva Inc Bank"'                 │ 16             │ 16                │ '"539125751"' │ '"4646527216"'  │ false     │
+│ 3       │ '5JXFHs8PJzk' │ 'M1ty1gR8B3' │ '"Rosenbaum, Dach and Goyette Bank"' │ 32             │ 32                │ '"956968094"' │ '"7151213986"'  │ false     │
+│ 4       │ 'fBzOsXo6JCj' │ 'WHjJ4qR2R2' │ '"Schaden - Halvorson Bank"'         │ 24             │ 24                │ '"845445036"' │ '"7971253935"'  │ false     │
+│ 5       │ 'WvRf3VBhD'   │ 'uBmeaz5pX'  │ '"Banco Itaú"'                       │ 10             │ 10                │ '"123asd12@"' │ '"1234213@#as"' │ false     │
+│ 6       │ 'ux7tYNAkL'   │ 'uBmeaz5pX'  │ '"Nu bank "'                         │ 8              │ 7                 │ '"123asd@#$"' │ '"1234213@#as"' │ false     │
+│ 7       │ 'nHXd0RvOz'   │ 'uBmeaz5pX'  │ '"Nu bank "'                         │ 8              │ 7                 │ '"123asd@#$"' │ '"1234213@#as"' │ false     │
+│ 8       │ '_-cOy49tL'   │ 'uBmeaz5pX'  │ '"Nu bank "'                         │ 8              │ 7                 │ '"123asd@#$"' │ '"1234213@#as"' │ false     │
+│ 9       │ 'd5cjEbQaq'   │ 'uBmeaz5pX'  │ '"QA Test Bank"'                     │ 12             │ 12                │ '"123456789"' │ '"987654321"'   │ false     │
+│ 10      │ 'X4uf7Mg8d'   │ 'uBmeaz5pX'  │ '"5 espaços"'                        │ 9              │ 9                 │ '"123456789"' │ '"987654321"'   │ false     │
+│ 11      │ 'bF1Qi69sw'   │ 'uBmeaz5pX'  │ '"BankX"'                            │ 5              │ 5                 │ '"123456789"' │ '"987654321"'   │ false     │
+│ 12      │ 'XuYpBdbgt'   │ 'uBmeaz5pX'  │ '"BankXY"'                           │ 6              │ 6                 │ '"123456789"' │ '"987654321"'   │ false     │
+│ 13      │ 'hUw5cwKfP'   │ 'uBmeaz5pX'  │ '"QA Routing Bank"'                  │ 15             │ 15                │ '"abcdefghi"' │ '"987654321"'   │ false     │
+│ 14      │ 'YfVDZ9APl'   │ 'uBmeaz5pX'  │ '"QA Test Bank"'                     │ 12             │ 12                │ '"123asd@#$"' │ '"987654321"'   │ false     │
+│ 15      │ 'IAUNHQ0zd'   │ 'uBmeaz5pX'  │ '"QA Account Bank"'                  │ 15             │ 15                │ '"123456789"' │ '"abcdefghi"'   │ false     │
+│ 16      │ 'h520sKQeT'   │ 'uBmeaz5pX'  │ '"QA Account Bank"'                  │ 15             │ 15                │ '"123456789"' │ '"1234213@#as"' │ false     │
+│ 17      │ 'HKZqflaxs'   │ 'uBmeaz5pX'  │ '"QA Zero Bank"'                     │ 12             │ 12                │ '"012345678"' │ '"001234567"'   │ false     │
+│ 18      │ '5rkghAFIS'   │ 'uBmeaz5pX'  │ '"Bank 3"'                           │ 6              │ 6                 │ '"123456789"' │ '"987654321"'   │ false     │
+│ 19      │ 'izLqFZrXF'   │ 'uBmeaz5pX'  │ '"     "'                            │ 5              │ 0                 │ '"123456789"' │ '"1234567890"'  │ false     │
+└─────────┴───────────────┴──────────────┴──────────────────────────────────────┴────────────────┴───────────────────┴───────────────┴─────────────────┴───────────┘

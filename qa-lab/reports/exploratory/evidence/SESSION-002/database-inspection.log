@@ -1,0 +1,13 @@
+┌─────────┬──────────────┬──────────────────────────────┬──────────────┬───────────────┐
+│ (index) │ id           │ username                     │ firstName    │ lastName      │
+├─────────┼──────────────┼──────────────────────────────┼──────────────┼───────────────┤
+│ 0       │ 'uBmeaz5pX'  │ '"Heath93"'                  │ '"Ted"'      │ '"Parisian"'  │
+│ 1       │ 'GjWovtg2hr' │ '"Arvilla_Hegmann"'          │ '"Kristian"' │ '"Bradtke"'   │
+│ 2       │ '_XblMqbuoP' │ '"Dina20"'                   │ '"Darrel"'   │ '"Ortiz"'     │
+│ 3       │ 'M1ty1gR8B3' │ '"Reyes.Osinski"'            │ '"Ruthie"'   │ '"Prosacco"'  │
+│ 4       │ 'WHjJ4qR2R2' │ '"Judah_Dietrich50"'         │ '"Lia"'      │ '"Rosenbaum"' │
+│ 5       │ 'VANly6PmK'  │ '"Heath93"'                  │ '"Daniele"'  │ '"Gonçalves"' │
+│ 6       │ '0vuzA9Ya3'  │ '"user name"'                │ '"teste"'    │ '"teste"'     │
+│ 7       │ 'YSJNSzIjT'  │ '""'                         │ '"teste"'    │ '"teste"'     │
+│ 8       │ 'yVlpIyhFf'  │ '"senha é apenas 4 espaços"' │ '"dani"'     │ '"dani"'      │
+└─────────┴──────────────┴──────────────────────────────┴──────────────┴───────────────┘

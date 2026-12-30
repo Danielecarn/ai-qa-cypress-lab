@@ -1,0 +1,36 @@
+Session: SESSION-003
+Scenario: EXP-BA-012b
+Execution date: 2026-12-30T20:00:46.557Z
+Endpoint: GET /bankAccounts/:bankAccountId
+
+Authenticated user: Arvilla_Hegmann
+Authenticated user ID: GjWovtg2hr
+
+Positive control - Own account
+Requested account ID: I8qfnpz9q4a
+HTTP status: 200
+Returned user ID: GjWovtg2hr
+Result: PASS
+
+Negative control - Unauthenticated
+Requested account ID: I8qfnpz9q4a
+HTTP status: 401
+Result: PASS
+
+Cross-user account retrieval
+Requested account ID: W7nU9i_al
+HTTP status: 200
+Returned account ID: W7nU9i_al
+Returned user ID: uBmeaz5pX
+Returned bank name: QA Auth Read Bank
+Expected HTTP status: 403 or 404
+Result: FAIL
+
+Conclusion:
+Authentication is enforced, but resource ownership
+validation is missing from the REST bank account
+retrieval operation.
+
+Classification: CONFIRMED_DEFECT
+Security category: Broken Object Level Authorization (BOLA)
+Related finding: FIND-BA-005
